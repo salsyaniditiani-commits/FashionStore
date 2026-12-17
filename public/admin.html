@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin — FashionStore</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="/">FASHION<span>STORE</span></a>
+    <nav><a href="/">Lihat Toko</a><a href="/#koleksi">Katalog</a></nav>
+    <span class="admin-label">ADMIN PANEL</span>
+  </header>
+
+  <main class="admin-wrap">
+    <div class="admin-heading">
+      <div><p class="eyebrow">FASHIONSTORE / MANAGEMENT</p><h1>Kelola <em>data.</em></h1>
+      <p class="admin-subtitle">Pengelolaan produk dan pelanggan pada database terdistribusi.</p></div>
+      <a class="button" href="/">KEMBALI KE TOKO ↗</a>
+    </div>
+
+    <div id="notice" class="notice" role="status" hidden></div>
+
+    <section class="admin-section">
+      <div class="section-title"><div><p class="eyebrow">CATALOG MANAGEMENT</p><h2>Data Produk</h2></div>
+        <button class="primary-btn" id="new-product">+ Tambah Produk</button></div>
+      <form id="product-form" class="editor" hidden>
+        <input type="hidden" name="id">
+        <h3 id="product-form-title">Tambah Produk</h3>
+        <div class="form-grid">
+          <label>Nama produk<input name="name" required maxlength="150"></label>
+          <label>Kategori<input name="category" required maxlength="80" placeholder="Atasan, Bawahan, Outerwear"></label>
+          <label>Ukuran<input name="size" required maxlength="20" placeholder="S, M, L, XL"></label>
+          <label>Warna<input name="color" required maxlength="40"></label>
+          <label>Harga (Rp)<input name="price" type="number" min="1" step="1" required></label>
+          <label>Stok<input name="stock" type="number" min="0" step="1" required></label>
+          <label class="wide">URL gambar (opsional)<input name="image_url" type="url" placeholder="https://..."></label>
+        </div>
+        <div class="form-actions"><button class="primary-btn" type="submit">Simpan Produk</button><button class="secondary-btn" type="button" data-cancel="product">Batal</button></div>
+      </form>
+      <div class="table-scroll"><table><thead><tr><th>ID</th><th>Produk</th><th>Kategori</th><th>Harga</th><th>Stok</th><th>Shard Stok</th><th>Aksi</th></tr></thead>
+      <tbody id="products-body"><tr><td colspan="7">Memuat produk...</td></tr></tbody></table></div>
+    </section>
+
+    <section class="admin-section">
+      <div class="section-title"><div><p class="eyebrow">CUSTOMER MANAGEMENT</p><h2>Data Pelanggan</h2></div>
+        <button class="primary-btn" id="new-customer">+ Tambah Pelanggan</button></div>
+      <form id="customer-form" class="editor" hidden>
+        <input type="hidden" name="id">
+        <h3 id="customer-form-title">Tambah Pelanggan</h3>
+        <div class="form-grid">
+          <label>Nama pelanggan<input name="name" required maxlength="100"></label>
+          <label>Email<input name="email" type="email" required maxlength="150"></label>
+        </div>
+        <div class="form-actions"><button class="primary-btn" type="submit">Simpan Pelanggan</button><button class="secondary-btn" type="button" data-cancel="customer">Batal</button></div>
+      </form>
+      <div class="table-scroll"><table><thead><tr><th>ID</th><th>Nama</th><th>Email</th><th>Lokasi Shard</th><th>Aksi</th></tr></thead>
+      <tbody id="customers-body"><tr><td colspan="5">Memuat pelanggan...</td></tr></tbody></table></div>
+    </section>
+    <p class="admin-footnote">Catatan: panel admin ini untuk demonstrasi lokal tugas akademik dan belum dilengkapi autentikasi/login. Jangan dipublikasikan sebagai panel produksi.</p>
+  </main>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

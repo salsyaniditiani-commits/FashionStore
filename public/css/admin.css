@@ -1,0 +1,25 @@
+.admin-label{font-size:10px;letter-spacing:1.5px;font-weight:700;color:var(--accent)}
+.admin-wrap{max-width:1180px;margin:0 auto;padding:65px 6% 90px}
+.admin-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:42px}
+.admin-heading h1{font-size:clamp(48px,6vw,70px);margin:12px 0;letter-spacing:-3px}
+.admin-subtitle{color:var(--muted);font-size:13px}
+.admin-section{background:#fff;padding:28px;margin:25px 0 35px;border:1px solid var(--line)}
+.section-title{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px}
+.section-title h2{font-size:28px;font-weight:500;margin:7px 0}
+.primary-btn,.secondary-btn,.action-btn{border:0;cursor:pointer;font:600 11px 'DM Sans',sans-serif;padding:12px 16px}
+.primary-btn{background:var(--ink);color:#fff}.secondary-btn{background:#eeece5;color:var(--ink)}
+.action-btn{padding:8px 10px;margin:2px}.edit-btn{background:#eeece5}.delete-btn{background:#f7e8e4;color:#9a3929}
+.table-scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:12px;text-align:left;min-width:650px}
+th{font-size:10px;letter-spacing:.8px;color:var(--muted);text-transform:uppercase;background:#f8f7f3}
+th,td{padding:14px 12px;border-bottom:1px solid var(--line)}td:first-child{font-weight:700}
+.editor{background:#f8f7f3;padding:22px;margin:20px 0 24px;border:1px solid var(--line)}
+.editor h3{margin:0 0 18px;font-size:18px}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.form-grid label{font-size:11px;font-weight:700;color:#555}
+.form-grid input{display:block;width:100%;margin-top:7px;padding:12px;border:1px solid #d9d7d0;background:#fff;font:13px 'DM Sans',sans-serif}
+.form-grid .wide{grid-column:1/-1}
+.form-actions{display:flex;gap:9px;margin-top:18px}
+.notice{padding:13px 16px;margin-bottom:20px;font-size:12px;background:#e7f2e9;color:#245b32}
+.notice.error{background:#f8e9e6;color:#8c3025}
+.admin-footnote{font-size:11px;color:var(--muted);line-height:1.7}
+@media(max-width:700px){.admin-wrap{padding:42px 5%}.admin-heading{display:block}.admin-heading .button{margin-top:15px}.admin-section{padding:17px}.section-title{align-items:start;flex-direction:column}.form-grid{grid-template-columns:1fr}.form-grid .wide{grid-column:auto}}
